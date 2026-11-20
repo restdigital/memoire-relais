@@ -1,0 +1,72 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Memoire Relais" width="100%">
+</p>
+
+<p align="center">
+  <img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-2F5BFF?style=flat-square">
+  <img alt="Skill Claude" src="https://img.shields.io/badge/Claude-skill-060A14?style=flat-square">
+  <img alt="Version 2.1.0" src="https://img.shields.io/badge/version-2.1.0-8E9AB2?style=flat-square">
+</p>
+
+# memoire-relais — Memoire Relais
+
+**Un second cerveau qui se lit au début de chaque session, s'écrit au moment où ça arrive, et une passation qui ne perd rien d'un chat ou d'une session à l'autre.**
+*Memory and lossless handoff between sessions and chats.*
+
+## ✦ Ce que fait le skill
+
+| | |
+|---|---|
+| **Lire** | Au début de la session : index, profil, STATE, erreurs. |
+| **Noter** | Décision, erreur, idée, source : une ligne tout de suite, graphe Obsidian en un seul groupe. |
+| **Relais session** | STATE.md réécrit sur gabarit, contrôlé par script, « Relais prêt » seulement pour une vraie passation. |
+| **Relais chat** | Mémoire du chat + prompt d'ouverture, ou bloc de passation sans fichiers. |
+| **Création** | Mode débutant ou avancé pour créer son AIOS (`creer_aios.py`). |
+
+## ✦ Installation
+
+**Télécharger** : bouton vert **Code → Download ZIP**, ou :
+
+```bash
+git clone https://github.com/horizonchapter/memoire-relais.git
+```
+
+**Claude Code** (pour tous tes projets) :
+
+```bash
+cp -r memoire-relais/skills/memoire-relais ~/.claude/skills/
+```
+
+**Claude (app et web)** : importe le fichier [`memoire-relais.zip`](memoire-relais.zip) dans les réglages des skills de Claude.
+
+## ✦ Utilisation
+
+- « Reprends où on en était. »
+- « Relais. »
+- « Note ça. »
+
+## ✦ Remplace
+
+Ce skill réunit [memoire-aios](https://github.com/horizonchapter/memoire-aios) (lire, noter, scripts) et [context-transfer](https://github.com/horizonchapter/context-transfer) (relais). memoire-aios reste la porte d'entrée pour débuter ; context-transfer est archivé.
+
+## ✦ Structure
+
+```
+memoire-relais/
+├── skills/memoire-relais/
+│   ├── SKILL.md
+│   ├── CHANGELOG.md
+│   ├── references/   règle de relais, gabarit STATE, lire et noter, reprise, passation de chat, création
+│   ├── exemples/     STATE d'exemple, arborescence, réponses
+│   └── scripts/      journal, controle_state, controle_aios, rappels, consolider, creer_aios...
+├── memoire-relais.zip
+└── assets/             bannière
+```
+
+## ✦ Voir aussi
+
+[design-horizon](https://github.com/horizonchapter/design-horizon) · [publication-sure](https://github.com/horizonchapter/publication-sure) · [pdf-sobre](https://github.com/horizonchapter/pdf-sobre) · [decision-business](https://github.com/horizonchapter/decision-business) · [skill-booster](https://github.com/horizonchapter/skill-booster) · [clearmind](https://github.com/horizonchapter/clearmind)
+
+## ✦ Licence
+
+[MIT](LICENSE). Historique des versions : [CHANGELOG](CHANGELOG.md).
