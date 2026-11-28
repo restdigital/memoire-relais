@@ -32,3 +32,8 @@
 - SKILL.md : section « Cas tranchés » (Prochaine action contradictoire, sous-étapes, emplacement de .passations et _archives, horloge et date inconnue, secret dans STATE-avant, <A_REMPLIR> en backticks, contenu d'un point d'étape, clôture + point d'étape, livrable validé, rien d'inventé) ; étape 5 cite la ligne INDEX.
 - Copies : memoire-aios/scripts reçoit les mêmes verifier_liens.py et journal.py (CLAUDE.md appelle ces chemins).
 - Non corrigé : `journal.py --selftest` écrit dans le dossier temporaire du système (mineur, signalé par le juge).
+
+## 2.2.0 (2026-11-28)
+- LIRE cherche par zone : connaissances dans `04-second-cerveau` d'abord (Smart Connections limité au dossier, mot exact, `rappels.py`), opérations dans STATE, boîtes et journal ; pas de recherche web avant le cerveau.
+- NOTER sans doublon : nouveau `scripts/avant_ecrire.py` (notes proches par titre, `--hook` facultatif pour Claude Code, `--selftest`) ; filtre des sources extérieures « utile ou nulle part » avec `_registre/sources-ecartees.md`.
+- Idée tirée de la méthode « LLM Wiki » d'Andrej Karpathy.

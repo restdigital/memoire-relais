@@ -5,7 +5,7 @@
 <p align="center">
   <img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-2F5BFF?style=flat-square">
   <img alt="Skill Claude" src="https://img.shields.io/badge/Claude-skill-060A14?style=flat-square">
-  <img alt="Version 2.1.0" src="https://img.shields.io/badge/version-2.1.0-8E9AB2?style=flat-square">
+  <img alt="Version 2.2.0" src="https://img.shields.io/badge/version-2.2.0-8E9AB2?style=flat-square">
 </p>
 
 # memoire-relais — Memoire Relais
@@ -18,7 +18,7 @@
 | | |
 |---|---|
 | **Lire** | Au début de la session : index, profil, STATE, erreurs. |
-| **Noter** | Décision, erreur, idée, source : une ligne tout de suite, graphe Obsidian en un seul groupe. |
+| **Noter** | Décision, erreur, idée, source : une ligne tout de suite, sans doublon (`avant_ecrire.py`), graphe Obsidian en un seul groupe. |
 | **Relais session** | STATE.md réécrit sur gabarit, contrôlé par script, « Relais prêt » seulement pour une vraie passation. |
 | **Relais chat** | Mémoire du chat + prompt d'ouverture, ou bloc de passation sans fichiers. |
 | **Création** | Mode débutant ou avancé pour créer son AIOS (`creer_aios.py`). |
@@ -58,7 +58,7 @@ memoire-relais/
 │   ├── CHANGELOG.md
 │   ├── references/   règle de relais, gabarit STATE, lire et noter, reprise, passation de chat, création
 │   ├── exemples/     STATE d'exemple, arborescence, réponses
-│   └── scripts/      journal, controle_state, controle_aios, rappels, consolider, creer_aios...
+│   └── scripts/      journal, avant_ecrire, controle_state, controle_aios, rappels, consolider, creer_aios...
 ├── memoire-relais.zip
 └── assets/             bannière
 ```

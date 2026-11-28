@@ -42,10 +42,10 @@ Le prochain Claude ne se souvient de rien : il relit le texte exact. Ce skill fa
 | « crée mon second cerveau », « crée mon AIOS » | `references/creation.md` |
 
 ## 1. LIRE
-`CLAUDE.md`, `INDEX.md`, `04-second-cerveau/Toi.md`, erreurs liées, `CLAUDE.md` et `STATE.md` du projet (« Reprise exacte » d'abord), `MEMOIRE.md`, `LECONS.md` et boîte de l'agent. Vérifier l'état réel des fichiers touchés ; signaler tout écart. Chercher avant de demander : Smart Connections, mot exact, `rappels.py`, journal. Sur « vas-y » : 5 lignes puis attendre l'accord. Détail : `references/lire-noter.md`.
+`CLAUDE.md`, `INDEX.md`, `04-second-cerveau/Toi.md`, erreurs liées, `CLAUDE.md` et `STATE.md` du projet (« Reprise exacte » d'abord), `MEMOIRE.md`, `LECONS.md` et boîte de l'agent. Vérifier l'état réel des fichiers touchés ; signaler tout écart. Chercher avant de demander, par zone : question de connaissance = `04-second-cerveau` d'abord (Smart Connections `search_by_text` limité à ce dossier, mot exact, `rappels.py`), question d'opérations = STATE, boîtes, journal ; jamais de recherche web avant d'avoir regardé le cerveau. Sur « vas-y » : 5 lignes puis attendre l'accord. Détail : `references/lire-noter.md`.
 
 ## 2. NOTER
-Une note = un fait, court, daté, relié, au bon endroit (table dans `references/lire-noter.md`). Journal, DECISIONS et INDEX par `scripts/journal.py` ; après une série d'écritures, `scripts/verifier_liens.py` = 1 groupe. Point d'étape : STATE.md (gabarit) + ligne du journal, SANS « Relais prêt », et on continue dans le même chat.
+Une note = un fait, court, daté, relié, au bon endroit (table dans `references/lire-noter.md`). Sans doublon : avant toute nouvelle note du cerveau, `python scripts/avant_ecrire.py "titre"` ; une note proche existe = l'enrichir au lieu d'en créer une. Source extérieure (vidéo, article, veille) : fiche seulement si elle sert un projet actif, apporte une info nouvelle et restera utile dans plus d'un mois ; sinon une ligne dans `_registre/sources-ecartees.md`. Jamais filtrés : mots, décisions et retours de l'utilisateur, source qu'il demande de garder. Journal, DECISIONS et INDEX par `scripts/journal.py` ; après une série d'écritures, `scripts/verifier_liens.py` = 1 groupe. Point d'étape : STATE.md (gabarit) + ligne du journal, SANS « Relais prêt », et on continue dans le même chat.
 
 ## 3. RELAIS SESSION (Claude Code)
 Pendant le relais, on n'avance PAS la tâche : on écrit seulement la passation.
