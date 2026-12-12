@@ -1,6 +1,6 @@
 ---
 name: memoire-relais
-description: Mémoire de l'AIOS et relais sans perte, en quatre modes. LIRE le second cerveau au début de chaque session (INDEX, Toi, STATE, erreurs). NOTER tout de suite chaque décision, erreur, idée, source ou info durable (journal, DECISIONS, INDEX par script, graphe Obsidian en un seul groupe). RELAIS SESSION dans Claude Code (STATE.md réécrit sur gabarit, contrôlé par script et par une lecture « jouer le prochain Claude », « Relais prêt » seulement pour un vrai relais). RELAIS CHAT claude.ai ou sans fichiers (MEMOIRE.md + prompt d'ouverture, ou bloc de passation). À utiliser au début de toute session reliée à l'AIOS, sur « vas-y », « reprends », « où j'en suis », « note ça », « retiens », « relais », « /relais », « passation », « context transfer », « fin de session », « nouveau chat », « la conversation est trop longue », à la reprise après relais, pour contrôler un STATE.md, et pour « crée mon second cerveau ».
+description: "Memory and lossless handoff for AI agents: read the project memory, note decisions, hand a session or chat over, or build your own AI operating system by answering questions. Use on: resume, where are we, note this, handoff, new chat, build my second brain."
 ---
 
 # Mémoire et relais
