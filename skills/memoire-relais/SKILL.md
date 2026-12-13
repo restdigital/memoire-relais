@@ -12,7 +12,7 @@ The next Claude has no memory of the session and rereads the exact text. This sk
 ## Rules for all modes
 - The folder's `CLAUDE.md` takes precedence. The complete handoff rule, word for word, is in `references/regle-relais-aios.md`.
 - Record things as they happen, without waiting until the end of the session.
-- Fidelity. Copy figures, paths, commands, links, and the user's exact words verbatim. Keep DECIDED (by whom and when), PROPOSED (unapproved), and HYPOTHESIS separate. Label figures VERIFIED, ESTIMATED, HYPOTHESIS, or UNKNOWN.
+- Fidelity. Copy figures, paths, commands, links, and the user's exact words verbatim. Keep DECIDED (by whom and when), PROPOSED (unapproved), and HYPOTHÈSE separate. Label figures VÉRIFIÉ, ESTIMÉ, HYPOTHESIS, or INCONNU.
 - Never include secrets or a third party's personal data. Write “[secret retiré]” and say where to find it.
 - Delete nothing. Move to `_archives/AAAA-MM/` (and log in `_registre/ARCHIVES.md`) or `_corbeille/AAAA-MM-JJ/` (with `MANIFESTE.md`). End each note with `↑ [[note parente]]`.
 - Never use emojis.

@@ -1,36 +1,35 @@
-# Lire et noter : le détail
+# Reading and recording information in detail
 
-## Lire (début de session)
-1. `CLAUDE.md`, `INDEX.md`, `04-second-cerveau/Toi.md`, les notes d'`Erreurs/` liées au sujet, le `CLAUDE.md` et le `STATE.md` du projet (« Reprise exacte » d'abord), la dernière note de `Sessions/`, la mémoire de l'agent (`_agents/<nom>/MEMOIRE.md` et `LECONS.md`) et sa boîte `_boite/<nom>.md`.
-2. Vérifier l'état réel des « Fichiers touchés » avant de modifier. Si STATE.md contredit l'état réel ou ce que dit l'utilisateur, le dire et se fier à l'état réel.
-3. Import : sections « À importer dans le cerveau » (suivi du soir, revue du mardi), lignes Notion « À importer : oui », vidéos et articles Utile ou Important pas encore importés : une note par élément, puis cocher « importé ».
-4. Sur « vas-y », « reprends », « où j'en suis » : 5 lignes (où on en est, décidé, reste, prochaine action proposée), puis attendre l'accord. Exception : la reprise après relais n'attend pas.
+## Reading at session startup
+1. Read `CLAUDE.md`, `INDEX.md`, `04-second-cerveau/Toi.md`, relevant notes in `Erreurs/`, the project's `CLAUDE.md` and `STATE.md` (« Reprise exacte » first), the latest note in `Sessions/`, agent memory (`_agents/<nom>/MEMOIRE.md` and `LECONS.md`) and the agent's inbox `_boite/<nom>.md`.
+2. Verify the actual state of « Fichiers touchés » before editing. If STATE.md conflicts with reality or what the user says, report the discrepancy and trust the observed state.
+3. Import items from « À importer dans le cerveau » sections (evening follow-up, Tuesday review), Notion rows marked « À importer : oui » and videos or articles marked Utile or Important that have yet to be imported. Create one note per item, then check « importé ».
+4. For « vas-y », « reprends » or « où j'en suis », give 5 lines covering status, decisions, remaining work and the proposed next action. Then wait for approval. Resume immediately after a handoff.
 
-Chercher avant de demander, dans cet ordre : Smart Connections (`search_by_text`, `search_similar`, `get_note`), mot exact (Omnisearch ou Grep), `python scripts/rappels.py mot1 mot2 --aios "<AIOS>"` (citer en une ligne « Rappel : ... »), puis journal, STATE des projets, boîtes, `_registre/passages.md`. Seulement ensuite, poser la question (chef direct d'abord).
+Search before asking, in this order. Start with Smart Connections (`search_by_text`, `search_similar`, `get_note`), then exact terms (Omnisearch or Grep). Run `python scripts/rappels.py mot1 mot2 --aios "<AIOS>"` (cite in one line as « Rappel : ... »), then check the journal, project STATE files, inboxes and `_registre/passages.md`. Only then ask, starting with the direct supervisor.
 
-## Noter (au moment où ça arrive)
-Une note = une idée, courte, datée, reliée (`↑ [[note parente]]`). Mettre à jour plutôt que dupliquer. Capture d'écran reçue : la décrire et noter le fait.
+## Recording information as it arises
+Keep each note short, dated and linked (`↑ [[note parente]]`). Cover one idea per note. Update existing notes to avoid duplicates. Describe incoming screenshots and record the facts they establish.
 
-| Ce qui arrive | Où (dans 04-second-cerveau sauf mention) |
+| Event | Destination (under 04-second-cerveau unless specified) |
 |---|---|
-| Décision | `DECISIONS.md` du projet (`AAAA-MM-JJ — décision — pourquoi`) et `Décisions/` si elle est durable |
-| Erreur ou piège | `Erreurs/` (ce qui s'est passé + règle) et `_agents/<agent>/LECONS.md` (`ERREUR : ... -> RÈGLE : ...`) |
-| Réussite validée | `LECONS.md` (`BIEN : ... -> À REFAIRE : ...`) |
-| Correction ou refus de l'utilisateur | `retours.md` du projet (mots exacts) et `Toi/Ce que Claude a appris de toi.md` |
-| Idée | `Idées/` |
-| Vidéo, article, livre | `Connaissances/Sources/` (auteur, lien, idées clés) puis la synthèse du sujet |
-| Habitude, demande répétée | `Habitudes/` (proposer un modèle ou un skill) |
-| Skill créé, modifié, supprimé | `Skills/` (une note par skill, historique daté) |
-| Outil, piège d'outil | fiche de l'outil depuis `Connaissances/INDEX-OUTILS.md` (section « Ajouts ») |
+| Decision | Project `DECISIONS.md` (`AAAA-MM-JJ — décision — pourquoi`) and `Décisions/` for lasting decisions |
+| Error or pitfall | `Erreurs/` (incident + rule) and `_agents/<agent>/LECONS.md` (`ERREUR : ... -> RÈGLE : ...`) |
+| Confirmed success | `LECONS.md` (`BIEN : ... -> À REFAIRE : ...`) |
+| Correction or rejection by the user | Project `retours.md` (exact words) and `Toi/Ce que Claude a appris de toi.md` |
+| Idea | `Idées/` |
+| Video, article, book | `Connaissances/Sources/` (author, link, key ideas), then the topic summary |
+| Habit or recurring request | `Habitudes/` (suggest a template or skill) |
+| Skill created, changed or removed | `Skills/` (one note per skill, dated history) |
+| Tool or tool-specific pitfall | Tool record linked from `Connaissances/INDEX-OUTILS.md` (« Ajouts » section) |
 
-Journal, DECISIONS et INDEX passent par le script (plusieurs sessions les écrivent ; à la main ils s'abîment) :
-- `python scripts/journal.py journal <date> <projet> <fait> <décisions> <prochaine étape> <bloqué par>` : une seule ligne par projet et par jour ; si elle existe, elle est remplacée : relire l'ancienne et passer la ligne complète.
+Use the script for the journal, DECISIONS and INDEX. Concurrent manual edits across sessions can corrupt them.
+- `python scripts/journal.py journal <date> <projet> <fait> <décisions> <prochaine étape> <bloqué par>` keeps one line per project per day. It replaces an existing line, so reread that line and supply the complete entry.
 - `python scripts/journal.py decision <DECISIONS.md> "<décision> — <pourquoi>"`.
-- `python scripts/journal.py index-date INDEX.md` ; `python scripts/journal.py verifier` (lecture seule).
+- `python scripts/journal.py index-date INDEX.md` and `python scripts/journal.py verifier` (read-only verification).
 
-Après chaque série d'écritures : `python scripts/verifier_liens.py "<AIOS>"` doit afficher 1 groupe ; sinon relier à la main, ou pour les notes de plus de 5 h `python scripts/relier_orphelins.py "<AIOS>" --appliquer`.
+After each batch of writes, `python scripts/verifier_liens.py "<AIOS>"` must show 1 group. Otherwise link notes manually or, for notes older than 5 h, run `python scripts/relier_orphelins.py "<AIOS>" --appliquer`.
 
-## Point d'étape et fin de travail (sans « Relais prêt »)
-- Point d'étape (livrable terminé ou changement de sujet) : STATE.md du projet (gabarit) + ligne du journal, version courte.
-- Fin de travail ou plus d'1 h sans échange : STATE.md, ligne du projet dans `INDEX.md`, note `Sessions/AAAA-MM-JJ`, notes durables, ligne du journal.
-
+## Checkpoints and closing work (without « Relais prêt »)
+- At a checkpoint (completed deliverable or topic change), update the project's STATE.md using the template and add a short journal entry.
+- When work ends or after more than 1 h without an exchange, update STATE.md, the project row in `INDEX.md`, the `Sessions/AAAA-MM-JJ` note, lasting notes and the journal entry.

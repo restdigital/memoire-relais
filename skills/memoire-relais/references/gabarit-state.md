@@ -1,17 +1,17 @@
-# Gabarit STATE.md (relais ultra précis)
+# STATE.md template for a precise handoff
 
-À copier entre les deux lignes `---8<---`, puis remplacer chaque `<A_REMPLIR : ...>`. Tant qu'il en reste un, `scripts/controle_state.py` rend ÉCHOUE.
-Limites : 80 lignes, 10 000 caractères, aucune section vide (écrire « aucun » si rien), on remplace, on n'empile pas. Ce qui sort du STATE va dans `recaps/` ou `DECISIONS.md` du projet, jamais à la poubelle.
+Copy the content between the two `---8<---` lines and replace every `<A_REMPLIR : ...>` placeholder. Any remaining placeholder causes `scripts/controle_state.py` to return ÉCHOUE.
+Limits are 80 lines and 10 000 characters. Fill every section (write « aucun » if empty). Replace the previous content without stacking versions. Move displaced material to the project's `recaps/` or `DECISIONS.md`. Never discard it.
 
-## Règles d'écriture, ligne par ligne
-- Une ligne = un fait. Phrases courtes. Chemins plutôt que contenu, pas de code recopié.
-- Fidélité : chiffres, chemins, commandes, liens, noms et identifiants recopiés à l'identique ; les demandes de l'utilisateur entre guillemets, avec ses mots exacts (MAJUSCULES comprises) et la date.
-- Statut de chaque affirmation qui n'est pas un fait vérifié : préfixe `DÉCIDÉ (l'utilisateur, date)`, `PROPOSÉ (non validé)` ou `HYPOTHÈSE`. Chiffre important : `VÉRIFIÉ (source, date)`, `ESTIMÉ`, `HYPOTHÈSE` ou `INCONNU`.
-- Dernière action : le résultat EXACT. Réussite = ce qui le prouve (sortie, compte, test). Échec = commande + message d'erreur recopié.
-- Prochaine action : exécutable sans poser de question. Elle nomme le fichier ou la commande, le résultat attendu et la façon de vérifier. Si elle dépend de l'utilisateur : « l'utilisateur : <geste exact> », et une action que l'agent peut faire en attendant.
-- Plan : une seule étape `[>]`. Les étapes `[x]` gardent leur preuve en quelques mots.
-- Fichier à moitié modifié : l'écrire en clair (`À MOITIÉ : lignes 40-80 pas encore reprises`).
-- Secret : jamais. Écrire « [secret retiré] » + où le retrouver (« gestionnaire de mots de passe », « .env du projet, non lu »).
+## Line-by-line writing rules
+- State one fact per line. Use short sentences and file paths instead of copied content or code.
+- Copy figures, paths, commands, links, names and identifiers exactly. Quote requests from the user verbatim, including CAPITALS, and date them.
+- Prefix every statement that is not a verified fact with `DÉCIDÉ (l'utilisateur, date)`, `PROPOSÉ (non validé)` or `HYPOTHÈSE`. Label material figures `VÉRIFIÉ (source, date)`, `ESTIMÉ`, `HYPOTHÈSE` or `INCONNU`.
+- For Dernière action, give the EXACT result. Supply evidence of success (output, count, test) or the command and verbatim error message for a failure.
+- Make Prochaine action executable without questions. Name the file or command, expected result and verification method. If the user must act, write « l'utilisateur : <geste exact> » and name something the agent can do meanwhile.
+- Mark only one plan step `[>]`. Keep brief evidence alongside each `[x]` step.
+- Flag partially edited files explicitly (`À MOITIÉ : lignes 40-80 pas encore reprises`).
+- Never include secrets. Write « [secret retiré] » and where to find the secret (« gestionnaire de mots de passe », « .env du projet, non lu »).
 
 ---8<---
 # STATE — <A_REMPLIR : projet>
@@ -60,5 +60,4 @@ Dernière mise à jour : <A_REMPLIR : AAAA-MM-JJ HH:MM> | Par : <A_REMPLIR : age
 ↑ [[<A_REMPLIR : CLAUDE du projet>]]
 ---8<---
 
-Exemple rempli qui passe le contrôle sans avertissement : [[02-skills/memoire-relais/exemples/state-exemple|exemples/state-exemple.md]].
-
+Completed example that passes without warnings — [[02-skills/memoire-relais/exemples/state-exemple|exemples/state-exemple.md]].
