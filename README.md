@@ -28,7 +28,7 @@
 **Télécharger** : bouton vert **Code → Download ZIP**, ou :
 
 ```bash
-git clone https://github.com/horizonchapter/memoire-relais.git
+git clone https://github.com/restdot/memoire-relais.git
 ```
 
 **Claude Code** (pour tous tes projets) :
@@ -71,7 +71,7 @@ memoire-relais/
 
 ## ✦ Voir aussi
 
-[clearmind](https://github.com/horizonchapter/clearmind) · [ecom-advanced](https://github.com/horizonchapter/ecom-advanced) · [design-horizon](https://github.com/horizonchapter/design-horizon) · [publication-check](https://github.com/horizonchapter/publication-check) · [memoire-relais](https://github.com/horizonchapter/memoire-relais)
+[clearmind](https://github.com/restdot/clearmind) · [ecom-advanced](https://github.com/restdot/ecom-advanced) · [design-horizon](https://github.com/restdot/design-horizon) · [publication-check](https://github.com/restdot/publication-check) · [memoire-relais](https://github.com/restdot/memoire-relais)
 
 ## ✦ Licence
 
