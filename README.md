@@ -9,7 +9,7 @@
 <p align="center">
   <img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-ffffff?style=flat-square&labelColor=151515">
   <img alt="Skill Claude" src="https://img.shields.io/badge/Claude-skill-ffffff?style=flat-square&labelColor=151515">
-  <img alt="Version 2.3.0" src="https://img.shields.io/badge/version-2.3.0-ffffff?style=flat-square&labelColor=151515">
+  <img alt="Version 2.4.0" src="https://img.shields.io/badge/version-2.4.0-ffffff?style=flat-square&labelColor=151515">
 </p>
 
 # memoire-relais — Memoire Relais
@@ -23,7 +23,7 @@
 |---|---|
 | **Lire** | Au début de la session : index, profil, STATE, erreurs. |
 | **Noter** | Décision, erreur, idée, source : une ligne tout de suite, sans doublon (`avant_ecrire.py`), graphe Obsidian en un seul groupe. |
-| **Relais session** | STATE.md réécrit sur gabarit, contrôlé par script, « Relais prêt » seulement pour une vraie passation. |
+| **Relais session** | STATE.md réécrit sur gabarit, contrôlé par script, relais sur place (`/clear`) avec déclencheurs étendus (60 % contexte, ressources, grosse demande, 20 messages) et réaffichage des images/aperçus et du contexte dès la reprise. |
 | **Relais chat** | Mémoire du chat + prompt d'ouverture, ou bloc de passation sans fichiers. |
 | **Création** | Mode débutant ou avancé pour créer son AIOS (`creer_aios.py`). |
 

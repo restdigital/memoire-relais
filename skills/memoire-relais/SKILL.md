@@ -71,3 +71,12 @@ During handoff, write the handoff only. Pause work on the task itself.
 
 ## If the folder cannot be accessed
 Say so in one sentence and supply notes ready to paste. Claim a note was saved only if it was.
+
+## Visual and context continuity after handoff
+- Before handing off, list in `STATE.md` (`## Reprise exacte`) the exact paths of any images, previews (`html_render`, screenshots, mockups), and concrete context the user needs to answer a pending question.
+- On the first message after a handoff or `/clear`, RE-SHOW those images/previews and the concrete context directly in the chat — never reply only "waiting for your feedback" without what the user is being asked to judge.
+
+## In-place handoff (same thread, multi-engine)
+- Prefer an in-place reset (`/clear` / `freshContext=true`) inside the **same thread** rather than opening a new thread, including when switching model or provider on quota limits, so the user keeps their conversation list clean.
+- Trigger a handoff proactively, not only at 60% context: >= 80 touched resources/attachments, a large incoming request on an already loaded thread (reset first for a clean context), a long chain of ~20+ messages or multiple accumulated topics, >1 h gap, a finished deliverable, or an explicit user request.
+- Subagents/workers never create top-level handoff threads: they write their result to disk or return it to the orchestrator.

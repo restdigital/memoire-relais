@@ -1,5 +1,9 @@
 # Changelog memoire-relais
 
+## 2.4.0 (2026-12-14)
+- Continuité visuelle après relais : `gabarit-state.md` ajoute le champ « À remontrer à l'utilisateur dès la reprise » dans `## Reprise exacte`, et `reprise.md` / `SKILL.md` imposent de réafficher directement dans le chat les images, aperçus et le contexte nécessaires pour toute question en attente.
+- Passation sur place dans le même fil (`/clear`, y compris sur bascule de modèle/fournisseur) et déclencheurs étendus (60 % contexte, 80 ressources, grosse demande à venir, ~20 messages enchaînés).
+
 ## 1.0.0 (2026-11-20)
 - Création par le CTO sur décision de l'utilisateur (tri des skills du 20/11) : fusion de memoire-aios 2.3.0 (lire, noter, scripts) et context-transfer (relais, mode bloc, mode reprise).
 - Règle de relais de CLAUDE.md recopiée mot pour mot (60 % via Jauge+ ou mot de l'utilisateur, « Relais prêt » seulement pour une vraie passation, étapes 1 à 6).

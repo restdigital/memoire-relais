@@ -27,6 +27,7 @@ Dernière mise à jour : <A_REMPLIR : AAAA-MM-JJ HH:MM> | Par : <A_REMPLIR : age
 - Fichiers touchés :
   - <A_REMPLIR : chemin> — fait : <A_REMPLIR> — reste : <A_REMPLIR : rien, ou À MOITIÉ + quoi>
 - Prochaine action : <A_REMPLIR : fichier ou commande> ; attendu : <A_REMPLIR : résultat> ; vérifier : <A_REMPLIR : comment>
+- À remontrer à l'utilisateur dès la reprise : <A_REMPLIR : chemins des images, aperçus, maquettes et contexte exact nécessaires pour répondre à toute question en attente, sinon « aucun »>
 - Ensuite : 1) <A_REMPLIR> 2) <A_REMPLIR>
 - Ne pas refaire : <A_REMPLIR : déjà fait ET vérifié, avec la preuve>
 
