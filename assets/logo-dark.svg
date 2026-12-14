@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="110" viewBox="0 0 360 110" role="img" aria-label="memoire-relais">
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="180,16 244,36 180,56 116,36" stroke-width="2.8"/>
+      <polyline points="116,55 180,75 244,55" stroke-width="2.4" opacity="0.65"/>
+      <polyline points="116,74 180,94 244,74" stroke-width="2.2" opacity="0.35"/>
+      <line x1="180" y1="36" x2="180" y2="94" stroke-width="2.2" opacity="0.5"/>
+      <circle cx="180" cy="36" r="4.5" fill="#ffffff" stroke="none"/>
+    </g>
+</svg>
